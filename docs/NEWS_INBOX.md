@@ -123,3 +123,13 @@ Catch-up for Nov 17–18 (the daily brief did not run those mornings).
 **Tasks for the planning agent**
 
 - [ ] Retarget the open 11-18 MCP rows to servers v2.6.0 and Inspector 2.17.0 / 1.0.7 — Those rows still name v2.5.0 / 2.16.0. Label: `[AGENT][LOCAL]` · Priority: P3 · https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0
+
+## 2026-12-11
+
+**News and updates**
+
+- Stardock [Fences 7.01](https://www.stardock.com/products/fences/history) adds docking to the top edge when the Windows 11 taskbar is placed at the top of the screen, lets groups docked to an edge follow taskbar moves automatically, and auto-recovers groups whose titlebar ended up off-screen or under the taskbar. Good edge cases for open-fences' multi-monitor/DPI placement logic.
+
+**Tasks for the planning agent**
+
+- [ ] Handle a top-positioned Windows 11 taskbar, let edge-docked groups follow taskbar moves, and auto-recover groups whose titlebar is off-screen or under the taskbar — Fences 7.01 had to ship fixes for exactly these placement bugs, so designing for them up front avoids lost groups. Label: [AGENT][LOCAL] · Priority: P3 · https://www.stardock.com/products/fences/history
